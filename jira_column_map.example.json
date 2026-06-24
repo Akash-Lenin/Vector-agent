@@ -1,0 +1,14 @@
+{
+  "id": "Issue key",
+  "summary": "Summary",
+  "description": "Description",
+  "resolution": "Resolution",
+  "status": "Status",
+  "priority": "Priority",
+  "labels": "Labels",
+  "project": "Project key",
+  "assignee": "Assignee",
+  "created": "Created",
+  "updated": "Updated",
+  "url": "Issue URL"
+}
